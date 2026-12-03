@@ -21,20 +21,15 @@ interface HevyWorkoutsResponse {
 }
 
 const HEVY_API_URL = "https://api.hevyapp.com/v1";
-const GITHUB_CONTRIBUTIONS_URL = "https://github.com/users/Hann8n/contributions";
 const PAGE_SIZE = 1;
 const EDGE_CACHE_SECONDS = 600;
-const ASSET_VERSION = "2026-10-20-work-pages-3";
+const ASSET_VERSION = "2026-12-03b";
 
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
     if (url.pathname === "/api/hevy" && request.method === "GET") {
       return hevyActivity(request, env, ctx);
-    }
-
-    if (url.pathname === "/api/github" && request.method === "GET") {
-      return githubActivity(request, ctx);
     }
 
     // API failures stay machine-readable rather than serving the website 404.
@@ -88,42 +83,6 @@ async function hevyActivity(request: Request, env: Env, ctx: ExecutionContext): 
     return fresh;
   } catch {
     return response({ error: "Unable to load lifting activity." }, 502);
-  }
-}
-
-async function githubActivity(request: Request, ctx: ExecutionContext): Promise<Response> {
-  const cache = caches.default;
-  const cacheKey = new Request(new URL("/api/github?schema=1", request.url).toString());
-  const cached = await cache.match(cacheKey);
-  if (cached) return cached;
-
-  try {
-    const result = await fetch(GITHUB_CONTRIBUTIONS_URL, {
-      headers: {
-        Accept: "text/html",
-        "User-Agent": "jackhannon.net activity viewer",
-      },
-    });
-    if (!result.ok) throw new Error("GitHub activity is unavailable.");
-
-    const html = await result.text();
-    const total = html.match(/([\d,]+)\s+contributions\s+in the last year/)?.[1];
-    const days = [...html.matchAll(/data-date="(\d{4}-\d{2}-\d{2})"[^>]*data-level="([0-4])"/g)]
-      .map(([, date, level]) => ({ date, level: Number(level) }))
-      .sort((left, right) => left.date.localeCompare(right.date));
-    if (!total || days.length < 350) throw new Error("GitHub calendar could not be read.");
-
-    const fresh = response({
-      contributions: Number(total.replaceAll(",", "")),
-      days,
-      updatedAt: new Date().toISOString(),
-    }, 200, {
-      "Cache-Control": "public, max-age=300, s-maxage=21600, stale-while-revalidate=86400",
-    });
-    ctx.waitUntil(cache.put(cacheKey, fresh.clone()));
-    return fresh;
-  } catch {
-    return response({ error: "Unable to load GitHub activity." }, 502);
   }
 }
 
