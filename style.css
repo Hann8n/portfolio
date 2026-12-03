@@ -91,7 +91,7 @@ main {
 .profile {
   display: flex;
   flex-direction: column;
-  gap: 1.25rem;
+  gap: 1.5rem;
   max-width: 25rem;
   width: 100%;
 }
@@ -99,7 +99,8 @@ main {
 .profile-header {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.75rem;
+  align-items: center;
+  gap: 1rem;
   font-weight: 500;
   letter-spacing: -0.0125em;
 }
@@ -108,8 +109,16 @@ main {
 .avatar {
   width: 4.75rem;
   height: 4.75rem;
-  border-radius: 2rem;
+  border-radius: 1.6rem;
   object-fit: cover;
+}
+
+/* A true squircle where the browser draws one; rounded square elsewhere. */
+@supports (corner-shape: squircle) {
+  .avatar {
+    border-radius: 50%;
+    corner-shape: squircle;
+  }
 }
 
 /* Profile Info */
@@ -132,8 +141,12 @@ main {
 }
 
 .subtitle {
+  margin-top: 0.25rem;
   color: var(--color-text-muted);
+  font-size: 0.95rem;
   font-weight: 500;
+  line-height: 1.45;
+  text-wrap: pretty;
 }
 
 .subtitle a {
@@ -194,21 +207,17 @@ main {
 /* ------------------------------------------------------------------ */
 /* Work list (homepage)                                                */
 /* ------------------------------------------------------------------ */
-.subtitle {
-  margin-top: 0.15rem;
-  font-size: 0.95rem;
-}
-
 .work {
-  padding-top: 1.25rem;
+  padding-top: 1.5rem;
   border-top: 1px solid var(--color-border);
 }
 
 .section-label {
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.25rem;
   color: var(--color-text-muted);
-  font-size: 0.8rem;
+  font-size: 0.8125rem;
   font-weight: 500;
+  letter-spacing: 0.01em;
 }
 
 .work-list {
@@ -220,9 +229,9 @@ main {
   -webkit-tap-highlight-color: transparent; /* the icon press is the feedback */
   background: var(--color-bg); /* opaque, so it reads as a card when it opens */
   display: flex;
-  align-items: flex-start;
-  gap: 0.85rem;
-  padding: 0.6rem 0;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.875rem 0;
 }
 
 .work-item + .work-item {
@@ -247,19 +256,25 @@ main {
 }
 
 .work-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
   min-width: 0;
   flex: 1;
-  line-height: 1.3;
 }
 
 .work-title {
+  font-size: 1rem;
   font-weight: 600;
   letter-spacing: -0.01em;
+  line-height: 1.25;
 }
 
 .work-desc {
   color: var(--color-text-muted);
-  font-size: 0.85rem;
+  font-size: 0.875rem;
+  line-height: 1.45;
+  text-wrap: pretty;
 }
 
 .work-arrow {
@@ -494,17 +509,6 @@ figcaption.center {
 
 .work-thumb--round {
   border-radius: 50%;
-}
-
-/* Top-align icon and arrow with the item title */
-.work-thumb {
-  margin-top: 0.125rem;
-}
-
-.work-arrow {
-  align-self: flex-start;
-  line-height: 1.3;
-  margin-top: 0.05rem;
 }
 
 /* Not found: the same profile layout, typography and neutral palette. */
