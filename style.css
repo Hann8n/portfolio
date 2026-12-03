@@ -229,9 +229,9 @@ main {
   -webkit-tap-highlight-color: transparent; /* the icon press is the feedback */
   background: var(--color-bg); /* opaque, so it reads as a card when it opens */
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 1rem;
-  padding: 0.875rem 0;
+  padding: 1rem 0;
 }
 
 .work-item + .work-item {
@@ -258,7 +258,7 @@ main {
 .work-copy {
   display: flex;
   flex-direction: column;
-  gap: 0.2rem;
+  gap: 0.15rem;
   min-width: 0;
   flex: 1;
 }
@@ -277,9 +277,17 @@ main {
   text-wrap: pretty;
 }
 
+.work-role {
+  margin-top: 0.2rem;
+  color: color-mix(in oklab, var(--color-text-muted) 75%, var(--color-bg));
+  font-size: 0.8125rem;
+  line-height: 1.35;
+}
+
 .work-arrow {
   color: var(--color-text-muted);
   font-size: 0.9rem;
+  line-height: 1.4;
   transition: transform 0.15s ease;
 }
 
