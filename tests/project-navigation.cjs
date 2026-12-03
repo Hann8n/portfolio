@@ -7,6 +7,7 @@ const evidence = process.env.EVIDENCE_DIR;
 const projects = [
   ['/work/gym-tracker/', 'Gym Tracker'],
   ['/work/orbyt/', 'Orbyt'],
+  ['/work/vicino/', 'Vicino AI'],
   ['/work/yik-yak/', 'Yik Yak, Virginia Tech'],
 ];
 if (evidence) fs.mkdirSync(evidence, { recursive: true });
