@@ -23,7 +23,7 @@ interface HevyWorkoutsResponse {
 const HEVY_API_URL = "https://api.hevyapp.com/v1";
 const PAGE_SIZE = 1;
 const EDGE_CACHE_SECONDS = 600;
-const ASSET_VERSION = "2026-12-03b";
+const ASSET_VERSION = "2026-12-03c";
 
 export default {
   async fetch(request, env, ctx) {

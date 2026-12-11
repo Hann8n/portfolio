@@ -4,7 +4,7 @@ import worker from '../src/index.ts';
 
 const root = new URL('../', import.meta.url);
 const home = await readFile(new URL('index.html', root), 'utf8');
-const paths = ['/work/gym-tracker/', '/work/orbyt/', '/work/yik-yak/'];
+const paths = ['/work/gym-tracker/', '/work/orbyt/', '/work/vicino/', '/work/yik-yak/'];
 const ctx = { waitUntil() {} };
 assert.doesNotMatch(home, /sheet\.js|<dialog\b|shadowrootmode|history\.(pushState|replaceState)/);
 
