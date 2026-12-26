@@ -22,33 +22,38 @@ img{max-width:100%}
 body{margin:0;background:#faf6eb}
 .case-back{display:inline-flex;align-items:center;align-self:flex-start;min-height:44px;margin:-14px 0 10px;color:#6b5a49;font-size:15px;font-weight:500;text-decoration:none;-webkit-tap-highlight-color:transparent}.case-back:hover{color:inherit}
 a{color:#7b2d26}a:hover{color:#561f1a}
+/* Floats, margins and plain colors, so old browsers lay this out too. */
+.shots{margin:-6px}.shots::after{content:"";display:table;clear:both}.shots img{float:left;width:33.33%;width:calc(33.333% - 12px);margin:6px}
+.shots.four img{width:23%;width:calc(25% - 12px)}
+.shots.tight{margin:-2px}.shots.tight img{width:calc(33.333% - 4px);margin:2px}
+.points li + li{margin-top:12px}
   </style>
 </head>
 <body>
-<div style="background: #faf6eb; color: #2b2119; font-family: 'Mozilla Text', ui-sans-serif, system-ui, sans-serif; font-size: 16px; line-height: 1.65; padding: 48px 20px 80px;">
+<div style="background: #faf6eb; color: #2b2119; font-family: 'Mozilla Text', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 16px; line-height: 1.65; padding: 48px 20px 80px;">
 <main style="max-width: 640px; margin: 0 auto; display: flex; flex-direction: column;">
 <a class="case-back" href="/">← Work</a>
-<header style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 18px; margin: 0 0 28px;">
-<img decoding="async" src="/images/work/yy-logo.webp" alt="" style="width: 72px; height: 72px; border-radius: 50%; flex-shrink: 0;">
-<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 4px;">
-<h1 style="width: fit-content; margin: 0; font-size: clamp(30px, 7.5vw, 40px); line-height: 1.08; text-wrap: balance; font-weight: 600; letter-spacing: -0.03em;">Yik Yak, Virginia Tech</h1>
+<header style="display: flex; flex-wrap: wrap; align-items: center; margin: 0 0 12px;">
+<img decoding="async" src="/images/work/yy-logo.jpg" alt="" style="width: 72px; height: 72px; margin: 0 18px 16px 0; border-radius: 50%; flex-shrink: 0;">
+<div style="flex: 1 1 280px; min-width: 0; margin: 0 0 16px; display: flex; flex-direction: column;">
+<h1 style="margin: 0 0 4px; font-size: 32px; font-size: clamp(30px, 7.5vw, 40px); line-height: 1.08; text-wrap: balance; font-weight: 600; letter-spacing: -0.03em;">Yik Yak, Virginia Tech</h1>
 <p style="margin: 0; font-size: 15px; line-height: 1.35; font-weight: 500; color: #7b2d26;">Campus Ambassador · Feb 2022 to Feb 2024</p>
 </div>
 </header>
 
 <p style="margin: 0 0 24px; font-size: 19px; line-height: 1.55; letter-spacing: -0.005em;">Yik Yak is an anonymous, location-based app where every campus has its own feed. As the Virginia Tech ambassador I ran the school's Instagram page: picking the posts worth sharing, designing how they looked, and partnering with other campus accounts. I also worked with the Yik Yak team on an in-person event that gave students a reason to download the app.</p>
 
-<div style="display: flex; flex-wrap: wrap; gap: 8px; margin: 0; font-size: 13px; line-height: 1.4; font-weight: 500;">
-<span style="padding: 6px 12px; border: 1px solid #e8dcc6; border-radius: 999px; color: #6b5a49;">Instagram</span>
-<span style="padding: 6px 12px; border: 1px solid #e8dcc6; border-radius: 999px; color: #6b5a49;">Content, design, partnerships</span>
-<a href="https://www.instagram.com/yikyakvtech/" style="padding: 6px 12px; border: 1px solid #7b2d26; border-radius: 999px; color: #2b2119; text-decoration: none;">@yikyakvtech ↗</a>
+<div style="display: flex; flex-wrap: wrap; margin: -4px; font-size: 13px; line-height: 1.4; font-weight: 500;">
+<span style="display: inline-block; margin: 4px; padding: 6px 12px; border: 1px solid #e8dcc6; border-radius: 999px; color: #6b5a49;">Instagram</span>
+<span style="display: inline-block; margin: 4px; padding: 6px 12px; border: 1px solid #e8dcc6; border-radius: 999px; color: #6b5a49;">Content, design, partnerships</span>
+<a href="https://www.instagram.com/yikyakvtech/" style="display: inline-block; margin: 4px; padding: 6px 12px; border: 1px solid #7b2d26; border-radius: 999px; color: #2b2119; text-decoration: none;">@yikyakvtech ↗</a>
 </div>
 
 <h2 style="margin: 56px 0 12px; font-size: 20px; line-height: 1.3; font-weight: 600; letter-spacing: -0.015em; color: #7b2d26;">One format, every day</h2>
 <p style="margin: 0;">I built a template that turns a yak into a post in minutes: the Virginia Tech pattern in school orange, the post card, and the vote count. It made the page recognizable in a feed and let me post while a joke was still current.</p>
 
 <figure style="margin: 32px 0 0;">
-<img loading="lazy" decoding="async" src="/images/work/yy-vt.webp" alt="A collage of Virginia Tech Yik Yak post designs on orange school-pattern backgrounds" style="width: 100%; height: auto; display: block; border: 1px solid #e8dcc6; border-radius: 12px;">
+<img loading="lazy" decoding="async" src="/images/work/yy-vt.jpg" alt="A collage of Virginia Tech Yik Yak post designs on orange school-pattern backgrounds" style="width: 100%; height: auto; display: block; border: 1px solid #e8dcc6; border-radius: 12px;">
 <figcaption style="margin: 12px 0 0; font-size: 13px; line-height: 1.5; color: #6b5a49;">Posts for @yikyakvtech.</figcaption>
 </figure>
 
@@ -56,7 +61,7 @@ a{color:#7b2d26}a:hover{color:#561f1a}
 <p style="margin: 0;">The best posts landed on moments the whole campus shared: game days, finals, graduation. I co-posted with Red Cup VT and the Radford Yik Yak page to reach their followers, and added stories and short video to keep the page from feeling like a repost account.</p>
 
 <figure style="margin: 32px 0 0;">
-<img loading="lazy" decoding="async" src="/images/work/yy-collabs.webp" alt="Collaboration posts with Radford and Red Cup VT, a graduation post, a game day post and Instagram stories" style="width: 100%; height: auto; display: block; border: 1px solid #e8dcc6; border-radius: 12px;">
+<img loading="lazy" decoding="async" src="/images/work/yy-collabs.jpg" alt="Collaboration posts with Radford and Red Cup VT, a graduation post, a game day post and Instagram stories" style="width: 100%; height: auto; display: block; border: 1px solid #e8dcc6; border-radius: 12px;">
 <figcaption style="margin: 12px 0 0; font-size: 13px; line-height: 1.5; color: #6b5a49;">Co-posts with Yik Yak Radford and Red Cup VT, game day, graduation and stories.</figcaption>
 </figure>
 
@@ -64,7 +69,7 @@ a{color:#7b2d26}a:hover{color:#561f1a}
 <p style="margin: 0;">I worked with Yik Yak on a sign-up event at Squires, the student center. The Yik Yak van came to campus, and every student who signed up or showed us the app got a pair of Yik Yak socks.</p>
 
 <figure style="margin: 32px auto 0; width: 100%; max-width: 208px; text-align: center;">
-<img loading="lazy" decoding="async" src="/images/work/yy-van.webp" alt="The teal Yik Yak van outside Squires, with students beside it" style="width: 100%; height: auto; display: block; border: 1px solid #e8dcc6; border-radius: 12px;">
+<img loading="lazy" decoding="async" src="/images/work/yy-van.jpg" alt="The teal Yik Yak van outside Squires, with students beside it" style="width: 100%; height: auto; display: block; border: 1px solid #e8dcc6; border-radius: 12px;">
 <figcaption style="margin: 12px 0 0; font-size: 13px; line-height: 1.5; color: #6b5a49;">The Yik Yak van at Squires, from the @yikyakvtech story.</figcaption>
 </figure>
 
@@ -72,13 +77,13 @@ a{color:#7b2d26}a:hover{color:#561f1a}
 <p style="margin: 0;">To close out 2023 I made a ten-slide recap for the page, in the style of a year-end wrapped post: the herd's most active day, the yak of the year, the most upvoted yak, and the running stories students followed all semester, like Movie Guy and Union Wi-Fi vs. Tornado.</p>
 
 <figure style="margin: 32px 0 0;">
-<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px;">
-<img loading="lazy" decoding="async" src="/images/work/recap-1.webp" alt="Recap cover: Yik Yak VT Recap 2023" style="width: 100%; height: auto; display: block;">
-<img loading="lazy" decoding="async" src="/images/work/recap-2.webp" alt="Our herd was most active on November 7th" style="width: 100%; height: auto; display: block;">
-<img loading="lazy" decoding="async" src="/images/work/recap-3.webp" alt="Yak of the year slide" style="width: 100%; height: auto; display: block;">
-<img loading="lazy" decoding="async" src="/images/work/recap-4.webp" alt="Most upvoted yak slide, 1.1K upvotes" style="width: 100%; height: auto; display: block;">
-<img loading="lazy" decoding="async" src="/images/work/recap-8.webp" alt="Movie Guy story slide" style="width: 100%; height: auto; display: block;">
-<img loading="lazy" decoding="async" src="/images/work/recap-9.webp" alt="Union Wi-Fi vs. Tornado story slide" style="width: 100%; height: auto; display: block;">
+<div class="shots tight">
+<img loading="lazy" decoding="async" src="/images/work/recap-1.jpg" alt="Recap cover: Yik Yak VT Recap 2023" style="height: auto; display: block;">
+<img loading="lazy" decoding="async" src="/images/work/recap-2.jpg" alt="Our herd was most active on November 7th" style="height: auto; display: block;">
+<img loading="lazy" decoding="async" src="/images/work/recap-3.jpg" alt="Yak of the year slide" style="height: auto; display: block;">
+<img loading="lazy" decoding="async" src="/images/work/recap-4.jpg" alt="Most upvoted yak slide, 1.1K upvotes" style="height: auto; display: block;">
+<img loading="lazy" decoding="async" src="/images/work/recap-8.jpg" alt="Movie Guy story slide" style="height: auto; display: block;">
+<img loading="lazy" decoding="async" src="/images/work/recap-9.jpg" alt="Union Wi-Fi vs. Tornado story slide" style="height: auto; display: block;">
 </div>
 <figcaption style="margin: 12px 0 0; font-size: 13px; line-height: 1.5; color: #6b5a49;">Six of the ten slides from the Yik Yak VT Recap '23 post.</figcaption>
 </figure>
@@ -87,7 +92,7 @@ a{color:#7b2d26}a:hover{color:#561f1a}
 <p style="margin: 0;">Ambassadors at three other schools hired me to design the look of their pages, each built on their own school colors and pattern.</p>
 
 <figure style="margin: 32px 0 0;">
-<img loading="lazy" decoding="async" src="/images/work/yy-other.webp" alt="Post designs for the Northern Colorado, Radford and Cal Poly Yik Yak pages" style="width: 100%; height: auto; display: block; border: 1px solid #e8dcc6; border-radius: 12px;">
+<img loading="lazy" decoding="async" src="/images/work/yy-other.jpg" alt="Post designs for the Northern Colorado, Radford and Cal Poly Yik Yak pages" style="width: 100%; height: auto; display: block; border: 1px solid #e8dcc6; border-radius: 12px;">
 <figcaption style="margin: 12px 0 0; font-size: 13px; line-height: 1.5; color: #6b5a49;">Designs for @yikyak_unco, @yikyak_radford and @calpoly.yikyak.</figcaption>
 </figure>
 

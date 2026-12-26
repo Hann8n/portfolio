@@ -22,36 +22,40 @@ img{max-width:100%}
 body{margin:0;background:#060709}
 .case-back{display:inline-flex;align-items:center;align-self:flex-start;min-height:44px;margin:-14px 0 10px;color:#a7adbd;font-size:15px;font-weight:500;text-decoration:none;-webkit-tap-highlight-color:transparent}.case-back:hover{color:inherit}
 a{color:#00DDE6}a:hover{color:#F4F7FF}
-.project-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-@media(max-width:600px){.project-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Floats, margins and plain colors, so old browsers lay this out too. */
+.shots{margin:-6px}.shots::after{content:"";display:table;clear:both}.shots img{float:left;width:33.33%;width:calc(33.333% - 12px);margin:6px}
+.shots.four img{width:23%;width:calc(25% - 12px)}
+.shots.tight{margin:-2px}.shots.tight img{width:calc(33.333% - 4px);margin:2px}
+.points li + li{margin-top:12px}
+@media(max-width:600px){.shots.four img{width:calc(50% - 12px)}}
   </style>
 </head>
 <body>
-<div style="background: #060709; color: #e6e9f2; font-family: 'Mozilla Text', ui-sans-serif, system-ui, sans-serif; font-size: 16px; line-height: 1.65; padding: 48px 20px 80px;">
+<div style="background: #060709; color: #e6e9f2; font-family: 'Mozilla Text', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 16px; line-height: 1.65; padding: 48px 20px 80px;">
 <main style="max-width: 640px; margin: 0 auto; display: flex; flex-direction: column;">
 <a class="case-back" href="/">← Work</a>
-<header style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 18px; margin: 0 0 28px;">
-<img decoding="async" src="/images/work/icon-orbyt.webp" alt="" style="width: 72px; height: 72px; flex-shrink: 0;">
-<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 4px;">
-<h1 style="width: fit-content; margin: 0; font-size: clamp(30px, 7.5vw, 40px); line-height: 1.08; text-wrap: balance; font-weight: 600; letter-spacing: -0.03em; color: #F4F7FF;">Orbyt</h1>
+<header style="display: flex; flex-wrap: wrap; align-items: center; margin: 0 0 12px;">
+<img decoding="async" src="/images/work/icon-orbyt.png" alt="" style="width: 72px; height: 72px; margin: 0 18px 16px 0; flex-shrink: 0;">
+<div style="flex: 1 1 280px; min-width: 0; margin: 0 0 16px; display: flex; flex-direction: column;">
+<h1 style="margin: 0 0 4px; font-size: 32px; font-size: clamp(30px, 7.5vw, 40px); line-height: 1.08; text-wrap: balance; font-weight: 600; letter-spacing: -0.03em; color: #F4F7FF;">Orbyt</h1>
 <p style="margin: 0; font-size: 15px; line-height: 1.35; font-weight: 500; color: #00DDE6;">Founder · Feb 2025 to present</p>
 </div>
 </header>
 
 <p style="margin: 0 0 24px; font-size: 19px; line-height: 1.55; letter-spacing: -0.005em; color: #F4F7FF;">Orbyt is a short-form video app built around communities, with looping video and its own look and feel. It runs on the AT Protocol, the open network behind Bluesky, so people own what they make: their profile, posts and follows are stored with their own account, not on Orbyt's servers. I designed, built and launched it, and it's in beta on iOS and the web.</p>
 
-<div style="display: flex; flex-wrap: wrap; gap: 8px; margin: 0; font-size: 13px; line-height: 1.4; font-weight: 500;">
-<span style="padding: 6px 12px; border: 1px solid #262a33; border-radius: 999px; color: #c3c8d4;">iOS and web</span>
-<span style="padding: 6px 12px; border: 1px solid #262a33; border-radius: 999px; color: #c3c8d4;">Product, brand, launch</span>
-<a href="https://getorbyt.com" style="padding: 6px 12px; border: 1px solid #3A2BF0; border-radius: 999px; background: #3A2BF0; color: #F4F7FF; text-decoration: none;">getorbyt.com ↗</a>
+<div style="display: flex; flex-wrap: wrap; margin: -4px; font-size: 13px; line-height: 1.4; font-weight: 500;">
+<span style="display: inline-block; margin: 4px; padding: 6px 12px; border: 1px solid #262a33; border-radius: 999px; color: #c3c8d4;">iOS and web</span>
+<span style="display: inline-block; margin: 4px; padding: 6px 12px; border: 1px solid #262a33; border-radius: 999px; color: #c3c8d4;">Product, brand, launch</span>
+<a href="https://getorbyt.com" style="display: inline-block; margin: 4px; padding: 6px 12px; border: 1px solid #3A2BF0; border-radius: 999px; background: #3A2BF0; color: #F4F7FF; text-decoration: none;">getorbyt.com ↗</a>
 </div>
 
 <figure style="margin: 48px 0 0;">
-<div class="project-gallery">
-<img loading="lazy" decoding="async" src="/images/work/orbyt-feed2.webp" alt="The video feed, with Following and Your mix tabs" style="width: 100%; height: auto; display: block; border: 1px solid #262a33; border-radius: 14px;">
-<img loading="lazy" decoding="async" src="/images/work/orbyt-chill.webp" alt="The /chill community page with members, videos and a Post button" style="width: 100%; height: auto; display: block; border: 1px solid #262a33; border-radius: 14px;">
-<img loading="lazy" decoding="async" src="/images/work/orbyt-search.webp" alt="Search results for funny, showing communities, people, tags and videos" style="width: 100%; height: auto; display: block; border: 1px solid #262a33; border-radius: 14px;">
-<img loading="lazy" decoding="async" src="/images/work/orbyt-camera.webp" alt="The in-app camera" style="width: 100%; height: auto; display: block; border: 1px solid #262a33; border-radius: 14px;">
+<div class="shots four">
+<img loading="lazy" decoding="async" src="/images/work/orbyt-feed2.jpg" alt="The video feed, with Following and Your mix tabs" style="height: auto; display: block; border: 1px solid #262a33; border-radius: 14px;">
+<img loading="lazy" decoding="async" src="/images/work/orbyt-chill.jpg" alt="The /chill community page with members, videos and a Post button" style="height: auto; display: block; border: 1px solid #262a33; border-radius: 14px;">
+<img loading="lazy" decoding="async" src="/images/work/orbyt-search.jpg" alt="Search results for funny, showing communities, people, tags and videos" style="height: auto; display: block; border: 1px solid #262a33; border-radius: 14px;">
+<img loading="lazy" decoding="async" src="/images/work/orbyt-camera.jpg" alt="The in-app camera" style="height: auto; display: block; border: 1px solid #262a33; border-radius: 14px;">
 </div>
 <figcaption style="margin: 12px 0 0; font-size: 13px; line-height: 1.5; color: #a7adbd;">The feed, a community, search, and the camera.</figcaption>
 </figure>
@@ -61,7 +65,7 @@ a{color:#00DDE6}a:hover{color:#F4F7FF}
 <p style="margin: 0;">Orbyt has its own profiles, follows, notifications and communities, and it connects to Bluesky the way Vine connected to Twitter. Anyone with a Bluesky account can join in one tap, find the friends they already follow, and share posts back to the wider network.</p>
 
 <h2 style="margin: 56px 0 12px; font-size: 20px; line-height: 1.3; font-weight: 600; letter-spacing: -0.015em; color: #00DDE6;">What I built</h2>
-<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 12px;">
+<ul class="points" style="margin: 0; padding-left: 20px;">
 <li><strong style="font-weight: 600; color: #F4F7FF;">Communities.</strong> Each one has its own feed, members and owner, with member-led moderation.</li>
 <li><strong style="font-weight: 600; color: #F4F7FF;">Two feeds.</strong> Following and Your mix.</li>
 <li><strong style="font-weight: 600; color: #F4F7FF;">Looping video.</strong> Every clip plays on a clean loop, with no stutter at the restart.</li>
@@ -70,7 +74,7 @@ a{color:#00DDE6}a:hover{color:#F4F7FF}
 </ul>
 
 <figure style="margin: 32px auto 0; width: 100%; max-width: 320px; text-align: center;">
-<img loading="lazy" decoding="async" src="/images/work/orbyt-beat.webp" alt="Audio trimmer with a Snap to beat toggle switched on" style="width: 100%; height: auto; display: block; border: 1px solid #262a33; border-radius: 14px;">
+<img loading="lazy" decoding="async" src="/images/work/orbyt-beat.jpg" alt="Audio trimmer with a Snap to beat toggle switched on" style="width: 100%; height: auto; display: block; border: 1px solid #262a33; border-radius: 14px;">
 <figcaption style="margin: 12px 0 0; font-size: 13px; line-height: 1.5; color: #a7adbd;">Snap to beat: pick a section of a song and the clip cuts line up with it.</figcaption>
 </figure>
 
