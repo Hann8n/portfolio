@@ -23,61 +23,66 @@ img{max-width:100%}
 /* Gym Tracker colors match its product site; portfolio typography and layout stay unchanged. */
 :root{color-scheme:light dark;--gt-bg:#ffffff;--gt-fg:#1c1c1e;--gt-secondary:#48484a;--gt-muted:#6e6e73;--gt-border:#e5e5ea;--gt-link:#b03a0c;--gt-link-hover:#861f41;--gt-button:#e5e5ea;--gt-button-hover:#dcdcde;--gt-button-fg:#1c1c1e}
 @media(prefers-color-scheme:dark){:root{--gt-bg:#000000;--gt-fg:#f2f2f7;--gt-secondary:#d1d1d6;--gt-muted:#aeaeb2;--gt-border:#38383a;--gt-link:#ff8e55;--gt-link-hover:#ffb48a;--gt-button:#2c2c2e;--gt-button-hover:#3a3a3c;--gt-button-fg:#e5e5ea}}
-body{margin:0;background:var(--gt-bg)}
-.case-back{display:inline-flex;align-items:center;align-self:flex-start;min-height:44px;margin:-14px 0 10px;color:var(--gt-muted);font-size:15px;font-weight:500;text-decoration:none;-webkit-tap-highlight-color:transparent}.case-back:hover{color:inherit}
-a{color:var(--gt-link);text-underline-offset:3px}a:hover{color:var(--gt-link-hover)}
-a:focus-visible{outline:2px solid var(--gt-link);outline-offset:4px}
-a.product-link{border-color:var(--gt-button);background:var(--gt-button);color:var(--gt-button-fg)}
-a.product-link:hover{background:var(--gt-button-hover);border-color:var(--gt-button-hover)}
+body{margin:0;background: #ffffff; background:var(--gt-bg)}
+.case-back{display:inline-flex;align-items:center;align-self:flex-start;min-height:44px;margin:-14px 0 10px;color: #6e6e73; color:var(--gt-muted);font-size:15px;font-weight:500;text-decoration:none;-webkit-tap-highlight-color:transparent}.case-back:hover{color:inherit}
+a{color: #b03a0c; color:var(--gt-link);text-underline-offset:3px}a:hover{color: #861f41; color:var(--gt-link-hover)}
+a:focus-visible{outline: 2px solid #b03a0c; outline:2px solid var(--gt-link);outline-offset:4px}
+a.product-link{border-color: #e5e5ea; border-color:var(--gt-button);background: #e5e5ea; background:var(--gt-button);color: #1c1c1e; color:var(--gt-button-fg)}
+a.product-link:hover{background: #dcdcde; background:var(--gt-button-hover);border-color: #dcdcde; border-color:var(--gt-button-hover)}
+/* Floats, margins and plain colors, so old browsers lay this out too. */
+.shots{margin:-6px}.shots::after{content:"";display:table;clear:both}.shots img{float:left;width:33.33%;width:calc(33.333% - 12px);margin:6px}
+.shots.four img{width:23%;width:calc(25% - 12px)}
+.shots.tight{margin:-2px}.shots.tight img{width:calc(33.333% - 4px);margin:2px}
+.points li + li{margin-top:12px}
   </style>
 </head>
 <body>
-<div style="background: var(--gt-bg); color: var(--gt-fg); font-family: 'Mozilla Text', ui-sans-serif, system-ui, sans-serif; font-size: 16px; line-height: 1.65; padding: 48px 20px 80px;">
+<div style="background: #ffffff; background: var(--gt-bg); color: #1c1c1e; color: var(--gt-fg); font-family: 'Mozilla Text', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 16px; line-height: 1.65; padding: 48px 20px 80px;">
 <main style="max-width: 640px; margin: 0 auto; display: flex; flex-direction: column;">
 <a class="case-back" href="/">← Work</a>
-<header style="display: grid; grid-template-columns: 72px minmax(0, 1fr); align-items: start; gap: 16px 18px; margin: 0 0 28px;">
-<img decoding="async" src="/images/work/icon-gym.webp" alt="" style="width: 72px; height: 72px; flex-shrink: 0;">
-<div style="min-width: 0; display: flex; flex-direction: column; gap: 4px;">
-<h1 style="width: fit-content; margin: 0; font-size: clamp(30px, 7.5vw, 40px); line-height: 1.08; text-wrap: balance; font-weight: 600; letter-spacing: -0.03em;">Gym Tracker</h1>
-<p style="margin: 0; font-size: 15px; line-height: 1.35; font-weight: 500; color: var(--gt-link);">Founder · Oct 2024 to present</p>
+<header style="display: flex; align-items: flex-start; margin: 0 0 28px;">
+<img decoding="async" src="/images/work/icon-gym.png" alt="" style="width: 72px; height: 72px; margin: 0 18px 0 0; flex-shrink: 0;">
+<div style="flex: 1 1 0%; min-width: 0; display: flex; flex-direction: column;">
+<h1 style="margin: 0 0 4px; font-size: 32px; font-size: clamp(30px, 7.5vw, 40px); line-height: 1.08; text-wrap: balance; font-weight: 600; letter-spacing: -0.03em;">Gym Tracker</h1>
+<p style="margin: 0; font-size: 15px; line-height: 1.35; font-weight: 500; color: #b03a0c; color: var(--gt-link);">Founder · Oct 2024 to present</p>
 </div>
 </header>
 
 <p style="margin: 0 0 24px; font-size: 19px; line-height: 1.55; letter-spacing: -0.005em;">Virginia Tech students check how busy the gym is before they walk over. I built Gym Tracker to make that answer easy to find, with live counts in the app and widgets on the home screen. I also created its App Store materials and built a way for campus clubs to introduce themselves to students in the app.</p>
 
-<div style="display: flex; flex-wrap: wrap; gap: 8px; margin: 0; font-size: 13px; line-height: 1.4; font-weight: 500;">
-<span style="padding: 6px 12px; border: 1px solid var(--gt-border); border-radius: 999px; color: var(--gt-secondary);">iOS · Android</span>
-<span style="padding: 6px 12px; border: 1px solid var(--gt-border); border-radius: 999px; color: var(--gt-secondary);">Product, marketing, club promotion</span>
-<a class="product-link" href="https://gymtracker.jackhannon.net" style="padding: 6px 12px; border-width: 1px; border-style: solid; border-radius: 999px; text-decoration: none;">gymtracker.jackhannon.net ↗</a>
+<div style="display: flex; flex-wrap: wrap; margin: -4px; font-size: 13px; line-height: 1.4; font-weight: 500;">
+<span style="display: inline-block; margin: 4px; padding: 6px 12px; border: 1px solid #e5e5ea; border: 1px solid var(--gt-border); border-radius: 999px; color: #48484a; color: var(--gt-secondary);">iOS · Android</span>
+<span style="display: inline-block; margin: 4px; padding: 6px 12px; border: 1px solid #e5e5ea; border: 1px solid var(--gt-border); border-radius: 999px; color: #48484a; color: var(--gt-secondary);">Product, marketing, club promotion</span>
+<a class="product-link" href="https://gymtracker.jackhannon.net" style="display: inline-block; margin: 4px; padding: 6px 12px; border-width: 1px; border-style: solid; border-radius: 999px; text-decoration: none;">gymtracker.jackhannon.net ↗</a>
 </div>
 
-<h2 style="margin: 56px 0 12px; font-size: 20px; line-height: 1.3; font-weight: 600; letter-spacing: -0.015em; color: var(--gt-fg);">Making the value clear</h2>
+<h2 style="margin: 56px 0 12px; font-size: 20px; line-height: 1.3; font-weight: 600; letter-spacing: -0.015em; color: #1c1c1e; color: var(--gt-fg);">Making the value clear</h2>
 <p style="margin: 0;">I wrote the App Store listing around the question students wanted answered: how busy is the gym? The screenshots show the crowd count first, then the widgets and campus ID, so someone can see what the app does before downloading it.</p>
 
 <figure style="margin: 32px 0 0;">
-<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px;">
-<img loading="lazy" decoding="async" src="/images/work/gt-store-live.webp" alt="App Store screenshot titled Live Data: live counts for War Memorial Hall, McComas Hall and the bouldering wall, with upcoming events" style="width: 100%; height: auto; display: block; border-radius: 16px;">
-<img loading="lazy" decoding="async" src="/images/work/gt-store-widgets.webp" alt="App Store screenshot titled Widgets: home screen and lock screen widgets showing gym capacity" style="width: 100%; height: auto; display: block; border-radius: 16px;">
-<img loading="lazy" decoding="async" src="/images/work/gt-store-id.webp" alt="App Store screenshot titled In-app ID: a campus ID barcode" style="width: 100%; height: auto; display: block; border-radius: 16px;">
+<div class="shots">
+<img loading="lazy" decoding="async" src="/images/work/gt-store-live.jpg" alt="App Store screenshot titled Live Data: live counts for War Memorial Hall, McComas Hall and the bouldering wall, with upcoming events" style="height: auto; display: block; border-radius: 16px;">
+<img loading="lazy" decoding="async" src="/images/work/gt-store-widgets.jpg" alt="App Store screenshot titled Widgets: home screen and lock screen widgets showing gym capacity" style="height: auto; display: block; border-radius: 16px;">
+<img loading="lazy" decoding="async" src="/images/work/gt-store-id.jpg" alt="App Store screenshot titled In-app ID: a campus ID barcode" style="height: auto; display: block; border-radius: 16px;">
 </div>
-<figcaption style="margin: 12px 0 0; font-size: 13px; line-height: 1.5; color: var(--gt-muted);">App Store screenshots: live counts and events, home and lock screen widgets, and the campus ID.</figcaption>
+<figcaption style="margin: 12px 0 0; font-size: 13px; line-height: 1.5; color: #6e6e73; color: var(--gt-muted);">App Store screenshots: live counts and events, home and lock screen widgets, and the campus ID.</figcaption>
 </figure>
 
-<h2 style="margin: 56px 0 12px; font-size: 20px; line-height: 1.3; font-weight: 600; letter-spacing: -0.015em; color: var(--gt-fg);">What I focused on</h2>
-<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 12px;">
+<h2 style="margin: 56px 0 12px; font-size: 20px; line-height: 1.3; font-weight: 600; letter-spacing: -0.015em; color: #1c1c1e; color: var(--gt-fg);">What I focused on</h2>
+<ul class="points" style="margin: 0; padding-left: 20px;">
 <li><strong style="font-weight: 600;">One number, fast.</strong> Widgets put the crowd level on the home screen, so most people never need to open the app.</li>
 <li><strong style="font-weight: 600;">Reasons to come back.</strong> I added Rec Sports events and a campus ID pass, so the app is useful at the door too.</li>
 <li><strong style="font-weight: 600;">A clear first impression.</strong> The listing and screenshots explain the app's purpose before someone installs it.</li>
 </ul>
 
-<h2 style="margin: 56px 0 12px; font-size: 20px; line-height: 1.3; font-weight: 600; letter-spacing: -0.015em; color: var(--gt-fg);">Free promotion for campus clubs</h2>
+<h2 style="margin: 56px 0 12px; font-size: 20px; line-height: 1.3; font-weight: 600; letter-spacing: -0.015em; color: #1c1c1e; color: var(--gt-fg);">Free promotion for campus clubs</h2>
 <p style="margin: 0;">I built a free way for registered Virginia Tech student organizations to apply for a feature in Gym Tracker. I made an application page for clubs and an admin tool to prepare and schedule features in the app.</p>
 <p style="margin: 16px 0 0;"><a href="https://gymtracker.jackhannon.net/clubs">See the club promotion page</a></p>
 
-<h2 style="margin: 56px 0 12px; font-size: 20px; line-height: 1.3; font-weight: 600; letter-spacing: -0.015em; color: var(--gt-fg);">What I took from it</h2>
+<h2 style="margin: 56px 0 12px; font-size: 20px; line-height: 1.3; font-weight: 600; letter-spacing: -0.015em; color: #1c1c1e; color: var(--gt-fg);">What I took from it</h2>
 <p style="margin: 0;">The clearest message starts with an everyday problem. When I market something now, I ask what someone needs to know before they will try it, and put that answer first.</p>
 
-<p style="margin: 64px 0 0; padding-top: 24px; border-top: 1px solid var(--gt-border); font-size: 14px; line-height: 1.5; color: var(--gt-muted);">Next: <a href="/work/orbyt/">Orbyt</a> · <a href="mailto:hi@jackhannon.net">hi@jackhannon.net</a></p>
+<p style="margin: 64px 0 0; padding-top: 24px; border-top: 1px solid #e5e5ea; border-top: 1px solid var(--gt-border); font-size: 14px; line-height: 1.5; color: #6e6e73; color: var(--gt-muted);">Next: <a href="/work/orbyt/">Orbyt</a> · <a href="mailto:hi@jackhannon.net">hi@jackhannon.net</a></p>
 </main>
 </div>
 </body>

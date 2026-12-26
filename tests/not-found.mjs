@@ -8,9 +8,9 @@ const css = await readFile(new URL('style.css', root), 'utf8');
 const config = JSON.parse(await readFile(new URL('wrangler.jsonc', root), 'utf8'));
 assert.equal(config.assets.not_found_handling, '404-page');
 assert.equal(config.assets.run_worker_first, true);
-assert.match(html, /<h1[^>]*>404 · Page not found<\/h1>/);
+assert.match(html, /<h1[^>]*>Page not found<\/h1>/);
 assert.match(html, /href="\/"/);
-assert.match(html, /href="\/style.css\?v=404-20261028"/);
+assert.match(html, /href="\/style.css\?v=404-20261226"/);
 assert.match(html, /class="profile not-found"/);
 assert.match(css, /\.not-found-home:focus-visible/);
 assert.match(css, /prefers-reduced-motion: reduce/);
@@ -53,7 +53,7 @@ if (process.env.PREVIEW_URL) {
     for (const method of ['GET', 'HEAD']) {
       const result = await fetch(new URL(path, base), { method });
       assert.equal(result.status, 404, `${method} ${path}`);
-      if (method === 'GET') assert.match(await result.text(), /404 · Page not found/);
+      if (method === 'GET') assert.match(await result.text(), /Page not found/);
     }
   }
   for (const path of ['/', '/style.css', '/fonts/mozilla-text-400.woff2', '/work/gym-tracker/', '/work/orbyt/']) {

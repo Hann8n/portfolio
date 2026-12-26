@@ -78,7 +78,7 @@ if (evidence) fs.mkdirSync(evidence, { recursive: true });
         await page.waitForTimeout(250);
         assert.ok(await page.evaluate(() => scrollY > 0), 'native keyboard scrolling works');
         if (route.includes('yik-yak')) {
-          const van = page.locator('img[src="/images/work/yy-van.webp"]');
+          const van = page.locator('img[src="/images/work/yy-van.jpg"]');
           await van.scrollIntoViewIfNeeded();
           assert.deepEqual(await van.evaluate(i => [i.naturalWidth, i.naturalHeight]), [640,685]);
           await screenshot(page, `yik-yak-van-${mode.width}.png`);
