@@ -24,3 +24,23 @@ Description: Turns SmartGym into a Hevy client for old devices.
  .
  Not made by or connected with SmartGym or Hevy.
 
+Package: io.github.hann8n.podfix
+Name: AirPods Fix for iOS 9.3.5
+Version: 1.3.3
+Architecture: iphoneos-arm
+Homepage: https://github.com/Hann8n/AirPodsFix
+Depiction: https://jackhannon.net/cydia/depictions/io.github.hann8n.podfix/
+SileoDepiction: https://jackhannon.net/cydia/depictions/io.github.hann8n.podfix.json
+Tag: purpose::extension, role::enduser, compatible_min::ios9.3.5, compatible_max::ios9.3.5
+Filename: debs/io.github.hann8n.podfix_1.3.3_iphoneos-arm.deb
+Size: 22670
+MD5sum: 054cd65d63ce56890fd3dabc4ba39bfe
+SHA256: 297af8e9350a52949e328ec677ddefd4d598ee8ab033f2c24f461c736e031a9a
+Description: Stops newer AirPods going silent and dropping on the iPod touch 5 with iOS 9.3.5, and adds stem presses, ear detection, automatic connecting, battery and noise control (Settings > Bluetooth). No Substrate needed. Based on Pod Revive by qcom-toolbox.
+Maintainer: Hann8n
+Author: Hann8n
+Section: Tweaks
+Installed-Size: 153
+Depends: firmware (>= 9.3.5), firmware (<< 9.3.6)
+Conflicts: com.qcom-toolbox.podrevive
+
