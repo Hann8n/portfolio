@@ -1,0 +1,108 @@
+{
+ "minVersion": "0.4",
+ "class": "DepictionTabView",
+ "headerImage": "https://jackhannon.net/cydia/banner.jpg?v=5edcbf22",
+ "tintColor": "#5E8C00",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "Details",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Your Hevy routines and workouts on an old iPod or iPhone, inside SmartGym and in its own style."
+    },
+    {
+     "class": "DepictionScreenshotsView",
+     "itemCornerRadius": 8,
+     "itemSize": "{160, 284}",
+     "screenshots": [
+      {
+       "url": "https://jackhannon.net/cydia/shots/workout.png",
+       "accessibilityText": "Logging a workout with the rest timer running"
+      },
+      {
+       "url": "https://jackhannon.net/cydia/shots/routine.png",
+       "accessibilityText": "A routine with its exercises and rep ranges"
+      },
+      {
+       "url": "https://jackhannon.net/cydia/shots/exercise.png",
+       "accessibilityText": "An exercise with its past sessions"
+      },
+      {
+       "url": "https://jackhannon.net/cydia/shots/history.png",
+       "accessibilityText": "Workout history"
+      },
+      {
+       "url": "https://jackhannon.net/cydia/shots/routines.png",
+       "accessibilityText": "The list of routines"
+      }
+     ]
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "* Your Hevy routines, history, custom exercises and measurements\n* Last time's numbers, rest timer, supersets, rep ranges and moving exercise drawings\n* Works without a connection: workouts wait and upload by themselves\n* Update a routine in Hevy when you finish a workout\n* One switch gives you the original SmartGym back. Removing the package does too, and your data stays"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "What you need"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "* A jailbroken 32-bit device on iOS 9.3 or 10, best with a 4-inch screen (tested on an iPod touch 5, iOS 9.3.5)\n* SmartGym 1.0.10, which is not included\n* A Hevy API key (hevy.com, Settings, Developer), which needs Hevy Pro\n\n**First install:** It takes about three minutes. Then open SmartGym and enter your key under More > Hevy Settings."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "Information"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Version",
+     "text": "1.2.1"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Tested on",
+     "text": "iPod touch 5, iOS 9.3.5"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Author",
+     "text": "Hann8n"
+    },
+    {
+     "class": "DepictionTableButtonView",
+     "title": "Report a problem",
+     "action": "https://github.com/Hann8n/cydia/issues"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Not made by or connected with SmartGym or Hevy. Some exercise drawings are by Everkinetic, extended by Bryl Lim in [Workout Guide](https://github.com/bryllim/workout-guide), recoloured, cropped and resized here, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "Changelog",
+   "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "1.2.1"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "* First public release"
+    }
+   ]
+  }
+ ]
+}

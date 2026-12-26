@@ -1,0 +1,13 @@
+{
+ "class": "FeaturedBannersView",
+ "itemSize": "{263, 148}",
+ "itemCornerRadius": 10,
+ "banners": [
+  {
+   "url": "https://jackhannon.net/cydia/banner.jpg?v=5edcbf22",
+   "title": "SmartGym + Hevy",
+   "package": "io.github.hann8n.smartgymhevy",
+   "hideShadow": false
+  }
+ ]
+}
