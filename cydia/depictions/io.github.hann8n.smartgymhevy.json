@@ -64,7 +64,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Version",
-     "text": "1.2.1"
+     "text": "1.3.0"
     },
     {
      "class": "DepictionTableTextView",
@@ -94,6 +94,14 @@
    "class": "DepictionStackView",
    "tabname": "Changelog",
    "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "1.3.0"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "* Scrolling through a workout is smooth\n* SmartGym opens straight into a workout in progress\n* Quicker typing of weight and reps, with Next and Log Set above the keys\n* A changed weight carries over to the sets still to come\n* Hold an exercise's name to reorder\n* Finishing with no sets logged asks whether to discard the workout"
+    },
     {
      "class": "DepictionHeaderView",
      "title": "1.2.1"
