@@ -1,0 +1,16 @@
+Origin: SmartGym + Hevy
+Label: SmartGym + Hevy
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm
+Components: main
+Description: SmartGym as a Hevy client
+MD5Sum:
+ 501cb7e1a540e0fb088bb5304f098f4e 1260 Packages
+ 06c5481ccb54439e948a1708da3617b1 702 Packages.gz
+ 56f8e93f6471cad0d9a380b748943852 785 Packages.bz2
+SHA256:
+ ab00962dc97d2e6f4e4e1342f7d6dfc0e308b19fdef01e88fcaf0760dc04d240 1260 Packages
+ b2c46be5707d1a6ddb5fbdefb442006286bc0759b70301ef11f212a70235888a 702 Packages.gz
+ 5d0291949784448998791c471405c53c38fbea042331de7ccee83032a9c1b5b9 785 Packages.bz2
