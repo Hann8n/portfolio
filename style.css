@@ -79,13 +79,16 @@ html {
   -moz-osx-font-smoothing: grayscale;
 }
 
+html, body {
+  height: 100%;
+}
+
 /* Layout */
 main {
   display: flex;
   justify-content: center;
   align-items: center;
-  min-height: 100vh;
-  min-height: 100dvh;
+  min-height: 100%; /* of the visible area: vh also counts what is under Safari's bars, so short pages would scroll */
   padding: 2rem;
   /* viewport-fit=cover lets the page run under Safari's bars; keep the
      content clear of them. */
