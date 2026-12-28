@@ -64,7 +64,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Version",
-     "text": "1.3.0"
+     "text": "1.3.1"
     },
     {
      "class": "DepictionTableTextView",
@@ -78,6 +78,11 @@
     },
     {
      "class": "DepictionTableButtonView",
+     "title": "Source code",
+     "action": "https://tangled.org/jack.orbyt.video/SmartGymHevy"
+    },
+    {
+     "class": "DepictionTableButtonView",
      "title": "Report a problem",
      "action": "https://github.com/Hann8n/cydia/issues"
     },
@@ -86,7 +91,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Not made by or connected with SmartGym or Hevy. Some exercise drawings are by Everkinetic, extended by Bryl Lim in [Workout Guide](https://github.com/bryllim/workout-guide), recoloured, cropped and resized here, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+     "markdown": "Not made by or connected with SmartGym or Hevy. Written and tested with agentic AI tools. No warranty. GPL-3.0. Some exercise drawings are by Everkinetic, extended by Bryl Lim in [Workout Guide](https://github.com/bryllim/workout-guide), recoloured, cropped and resized here, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
     }
    ]
   },
@@ -94,6 +99,14 @@
    "class": "DepictionStackView",
    "tabname": "Changelog",
    "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "1.3.1"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "* Source code published under GPL-3.0\n* No changes to the app"
+    },
     {
      "class": "DepictionHeaderView",
      "title": "1.3.0"
