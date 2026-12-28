@@ -7,10 +7,10 @@ Architectures: iphoneos-arm
 Components: main
 Description: SmartGym as a Hevy client
 MD5Sum:
- 53c138953d4857a3ecd38e994a762e0d 2276 Packages
- 7b57b5d7f5f1a04ec6693ffe4ca18c48 1050 Packages.gz
- 077577435b75e61589c3dcb3f0caa6a0 1172 Packages.bz2
+ a3fcfd6a33f75f8b998941b13b1090b5 2394 Packages
+ f3502ba475cfee95d134d133a5dffcfa 1114 Packages.gz
+ 8bdba395e4191eb81ac65fbdb49eaf6f 1234 Packages.bz2
 SHA256:
- d924d0e8713cad6681859dce46b27f48a031fccbfaff5cfbb9f8f3cc6c3c87e9 2276 Packages
- 846455801c7dfa4828c53e87c32948e32b8d61e8e0acc4c47eea7f340f9d4d37 1050 Packages.gz
- 794f816f6b27153b13405cb88448f348e27c2bae556adee92127589de9bebdd8 1172 Packages.bz2
+ 1500588f59ea50494ace0410b6a8a75c4f76728368ec8baad29830e240734856 2394 Packages
+ 7929eece0b3df94610fce3ebc637676f5040eca85c3a8a6968fdb733f98ede3e 1114 Packages.gz
+ 1dc0d1e32e837b498d127415b8667484aaba6690afbd3560427ec1ebc84390e0 1234 Packages.bz2
