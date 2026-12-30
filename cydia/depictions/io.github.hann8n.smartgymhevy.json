@@ -64,7 +64,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Version",
-     "text": "1.3.1"
+     "text": "1.4.0"
     },
     {
      "class": "DepictionTableTextView",
@@ -99,6 +99,14 @@
    "class": "DepictionStackView",
    "tabname": "Changelog",
    "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "1.4.0"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "* Replace an exercise during a workout: tap its name, then Replace Exercise. The closest ones come first, and sets already logged stay with the old one\n* Swipe to delete an exercise, on its name or in the reorder list\n* The exercise you drag no longer lets the others show through\n* Drawings for 136 more exercises; some show the same or a close movement on other equipment"
+    },
     {
      "class": "DepictionHeaderView",
      "title": "1.3.1"
