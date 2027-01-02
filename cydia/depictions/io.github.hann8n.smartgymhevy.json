@@ -64,7 +64,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Version",
-     "text": "1.4.0"
+     "text": "1.4.1"
     },
     {
      "class": "DepictionTableTextView",
@@ -99,6 +99,14 @@
    "class": "DepictionStackView",
    "tabname": "Changelog",
    "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "1.4.1"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "* Fixed a freeze when opening the keyboard soon after a restart, a respring or an install"
+    },
     {
      "class": "DepictionHeaderView",
      "title": "1.4.0"

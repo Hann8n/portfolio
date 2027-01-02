@@ -1,6 +1,6 @@
 Package: io.github.hann8n.smartgymhevy
 Name: SmartGym + Hevy
-Version: 1.4.0
+Version: 1.4.1
 Architecture: iphoneos-arm
 Section: Tweaks
 Priority: optional
@@ -13,10 +13,10 @@ Homepage: https://jackhannon.net/cydia/
 Depiction: https://jackhannon.net/cydia/depictions/io.github.hann8n.smartgymhevy/
 SileoDepiction: https://jackhannon.net/cydia/depictions/io.github.hann8n.smartgymhevy.json
 Tag: purpose::extension, role::enduser, compatible_min::ios9.3, compatible_max::ios10.3.4
-Filename: debs/io.github.hann8n.smartgymhevy_1.4.0_iphoneos-arm.deb
-Size: 2225892
-MD5sum: 9f90ed767d921043718872a6027377f9
-SHA256: da1f2990c7b7e6046cb5e874db129ae502ede4b21084c036fe3a44b57d5c2fbe
+Filename: debs/io.github.hann8n.smartgymhevy_1.4.1_iphoneos-arm.deb
+Size: 2225974
+MD5sum: 83e9ad2235911c8ecd3e8840968ba258
+SHA256: 70e662aff795af46dbea832eefa973d9f5b3edd1f9462e56841ba43963e60bee
 Description: Turns SmartGym into a Hevy client for old devices.
  Your Hevy routines, history, custom exercises and measurements inside SmartGym, in its own style. Log workouts with last time's numbers and a rest timer; without a connection they wait and upload later.
  .
